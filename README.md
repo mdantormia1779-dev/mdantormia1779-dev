@@ -9,7 +9,7 @@
 
   <!-- QUICK CONTACT & LOCATION -->
   <p align="center">
-    📍 <b>Rangpur, Bangladesh</b> &nbsp;•&nbsp; 
+    📍 <b>Dhaka, Bangladesh</b> &nbsp;•&nbsp; 
     📞 <b>+8801318964063</b> &nbsp;•&nbsp; 
     ✉️ <b>mdantormia1779@gmail.com</b>
   </p>
