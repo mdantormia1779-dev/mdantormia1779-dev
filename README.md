@@ -7,7 +7,7 @@
   <!-- DYNAMIC TYPING SVG ANIMATION -->
   <p align="center">
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;Frontend+Developer;React+%26+Next.js+Expert;Building+Scalable+Web+Apps" alt="Typing SVG" />
+      <img width="1344" height="756" alt="banner" src="https://github.com/user-attachments/assets/ce3ee0f9-e643-4f8b-8ed4-e9c6528afe7c" />
     </a>
   </p>
 
