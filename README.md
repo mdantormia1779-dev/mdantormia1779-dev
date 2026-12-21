@@ -1,9 +1,5 @@
 <div align="center">
 
-  <!-- TOP HEADER BANNER -->
- <img width="3360" height="1280" alt="Gemini_Generated_Image_lo14o4lo14o4lo14" src="https://github.com/user-attachments/assets/1f5d9711-ca3b-44ff-85ec-a6f88bea108c" />
-
-
   <!-- DYNAMIC TYPING SVG ANIMATION -->
   <p align="center">
     <a href="https://git.io/typing-svg">
